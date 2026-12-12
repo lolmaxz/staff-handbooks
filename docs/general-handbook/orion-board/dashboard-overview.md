@@ -96,7 +96,7 @@ Staff-sent <code>/reminder</code> is separate. Options and cooldown: [Slash Comm
   </Card>
   <Card title="/close-request" status="success" icon="✋">
     <CommandCard cmd="/close-request" perms="Staff" cardColor="green">
-      Staff requests closure from the ticket opener. The opener gets Close/Deny buttons. Use when staff feel the user is done—lets the member close when they're ready. Only the ticket opener can click Close or Deny.
+      Staff requests closure from the ticket opener. The opener gets Close/Deny buttons. Use when staff feel the user is done—lets the member close when they're ready. Only the ticket opener can click Close or Deny. To ask someone else in the ticket instead, set the <code>user</code> option 🆕: that member is pinged, and only they can click the buttons.
     </CommandCard>
   </Card>
 </CardGrid>
