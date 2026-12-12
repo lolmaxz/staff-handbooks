@@ -5,6 +5,8 @@ title: Hephia V2 Commands
 
 import CardGrid, { Card } from "@site/src/components/CardGrid";
 import DiscordButton from "@site/src/components/DiscordButton";
+import ContextMenuChain, { ContextMenuItem } from "@site/src/components/ContextMenuItem";
+import SlashCommand from "@site/src/components/SlashCommand";
 
 # Hephia V2 Commands 🤖
 
@@ -20,6 +22,7 @@ Hephia V2 handles **VRChat linking**, **group tools**, **XP**, and a few staff u
 
 - **`/say`** — Make Hephia post a message in a text channel
 - **Check Linking Status** — Right-click a user → Apps → check VRChat / Discord / world link status
+- **`/link-status`** — The same check as a slash command, with lookup by Discord ID or VRChat account
 - **`/vrchat join-requests`** — Browse pending VRChat group join requests
 - **`/vrchat group-stats`** — View Eden VRChat group stats
 
@@ -52,10 +55,15 @@ Use `/say` when you want the message to come from the bot instead of your own ac
 
 ---
 
-### Check Linking Status (context menu)
+### Check Linking Status (context menu) {#check-linking-status}
 
 <Card title="Check Linking Status" status="success" icon="🔗">
-  <p><strong>How to use:</strong> Right-click a member → <strong>Apps</strong> → <strong>Check Linking Status</strong></p>
+  <p><strong>How to use:</strong> Right-click a member, then:</p>
+  <ContextMenuChain>
+    <ContextMenuItem label="Apps" />
+    <ContextMenuItem label="Hephia V2" image={require("@site/static/img/sandbox/hephia-v2-avatar.png").default} />
+    <ContextMenuItem label="Check Linking Status" />
+  </ContextMenuChain>
   <p><strong>Who can use it:</strong> Eden staff (same staff role set as <code>/say</code>).</p>
   <p>Shows a private embed with everything Hephia knows about that person's Discord ↔ VRChat link, including:</p>
   <ul>
@@ -66,6 +74,35 @@ Use `/say` when you want the message to come from the bot instead of your own ac
     <li>VRChat user ID and last known trust rank</li>
   </ul>
   <p style={{fontSize: '0.9em', color: '#888', marginTop: '0.5em'}}>Works even if the person has left the server (with fewer Discord fields). Reply is always private to you.</p>
+</Card>
+
+---
+
+### `/link-status` {#link-status}
+
+<SlashCommand
+  command="link-status"
+  description="Check the VRChat linking status of a member (staff only)."
+  bot="Hephia V2"
+  avatar={require("@site/static/img/sandbox/hephia-v2-avatar.png").default}
+  options={[
+    { name: "member", description: "A Discord member" },
+    { name: "discord-id", description: "A Discord user ID" },
+    { name: "vrchat-id", description: "A VRChat user ID (usr_...)" },
+    { name: "vrchat-username", description: "A VRChat display name" },
+    { name: "public", description: "Show the result to everyone in the channel (default: only you)" },
+  ]}
+/>
+
+<Card title="/link-status" status="success" icon="🔎">
+  <p><strong>Who can use it:</strong> Eden staff (same as <strong>Check Linking Status</strong>). It shows the same information.</p>
+  <ul>
+    <li>Give <strong>only one</strong> of <code>member</code>, <code>discord-id</code>, <code>vrchat-id</code> or <code>vrchat-username</code></li>
+    <li>With no lookup, it checks <strong>you</strong></li>
+    <li>The reply is private to you unless you set <code>public</code> to <code>true</code></li>
+    <li>A VRChat account Hephia has stored but that has no Discord link still shows its VRChat details, marked as not linked to a Discord user</li>
+    <li>If several accounts share a VRChat name, Hephia lists their IDs. Run it again with <code>vrchat-id</code></li>
+  </ul>
 </Card>
 
 ---

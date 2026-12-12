@@ -55,6 +55,8 @@ Any staff member can check a member's link. **Always start here** when someone r
 
 **Mobile:** tap the member's profile, tap the **3 dots** in the corner, then the same path: **Apps** → **Hephia V2** → **Check Linking Status**.
 
+**Slash command:** [`/link-status`](/docs/general-handbook/hephia-bot/hephia-bot-v2#link-status) shows the same result and is often easier on mobile. Use it when you only have a Discord ID, a VRChat ID (`vrchat-id`) or a VRChat name (`vrchat-username`).
+
 <div style={{ display: 'flex', gap: '30px', alignItems: 'flex-start', flexWrap: 'wrap' }}>
   <div style={{ flex: 1, minWidth: '14rem' }}>
     <p>It shows:</p>

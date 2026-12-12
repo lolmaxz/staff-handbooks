@@ -220,6 +220,7 @@ Three types of ban votes based on severity:
 <CardGrid columns={2}>
   <Card title="Check Linking Status" status="info" icon="🔍">
     <p>Right-click on a user's avatar or username → <strong>Apps</strong> → <strong>Check Linking Status</strong></p>
+    <p>Or run <code>/link-status</code>.</p>
     <p><DiscordButton type="secondary" emoji="🔍">Check Linking Status</DiscordButton></p>
   </Card>
 

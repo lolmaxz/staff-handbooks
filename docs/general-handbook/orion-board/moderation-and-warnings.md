@@ -98,6 +98,8 @@ If the member was **not currently in the server** when the warning was issued (f
   action: Restrict or Granted. user, reason optional. Uses <RoleBadge role="Restricted Access" color="#e87878" />, not Unverified.
 </CommandCard>
 
+Orion also gives Restricted Access by itself when a warning goes unanswered for 3 days, and removes it once the member acknowledges. It never removes a Restricted Access that staff added by hand. Details: [If they never acknowledge](/docs/general-handbook/orion-board/orion-board-server-mail#ignored-warning).
+
 ---
 
 ## Dashboard: Viewing and Editing
