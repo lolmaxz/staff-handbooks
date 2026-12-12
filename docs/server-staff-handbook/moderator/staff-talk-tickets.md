@@ -201,8 +201,6 @@ If they do not reply or acknowledge within <u>3 days</u>, Orion gives them <Role
 
 If this still does not work, the <RoleBadge role="Head Moderator" color="#e68027" /> may decide to close the ticket and log it as "unresponsive".
 :::
-
-- Remove the member from the ticket after they acknowledge the warning/punishment using `/remove-member`.
 </p>
 </details>
 
