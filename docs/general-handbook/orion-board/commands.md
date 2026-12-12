@@ -253,7 +253,7 @@ Only you can see this reply. **Granted** says the role was removed and server ac
 </CommandCard>
 
 <CommandCard cmd="/close-request" perms="Staff" cardColor="green">
-  Request closure from ticket opener. Opener gets Close/Deny buttons. Use when staff feel the user is done. reason optional.
+  Request closure from ticket opener. Opener gets Close/Deny buttons. Use when staff feel the user is done. reason optional. <Tooltip tip="Optional. Must already be in the ticket. That member is pinged instead of the opener, and only they can press the buttons." width="20rem">user</Tooltip> optional 🆕.
 </CommandCard>
 
 <CommandCard cmd="/add-member" perms="Staff" cardColor="blue">

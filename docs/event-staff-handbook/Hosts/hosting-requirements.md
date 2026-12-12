@@ -20,3 +20,7 @@ title: Hosting Requirements
 :::danger Watch Out!
 Recording events is not permitted unless explicitly stated (e.g., a talent show). Inform members that event recordings are not allowed without proper authorization.
 :::
+
+:::note Activity stats
+The events you host are recorded in staff activity stats. They are only used to let the managers know how active each staff member is and to see who is missing in action.
+:::

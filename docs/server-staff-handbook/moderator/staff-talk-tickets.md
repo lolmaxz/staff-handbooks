@@ -193,7 +193,7 @@ Remain calm and objective! If you feel yourself getting frustrated, please step 
 
 **Do not remove the member before they have acknowledged the punishment.** We need explicit acknowledgement to confirm they read and understood the rule break and the action taken.
 
-While waiting for acknowledgement, **ping the member every ~24 hours** to bring the ticket back to their attention. Use <code>/reminder</code> — if you opened the ticket yourself, set <code>user</code> to the member so you do not ping yourself. Warning tickets ping the warned member automatically when <code>user</code> is left empty. Cooldown and options: [Slash Commands — /reminder](/docs/general-handbook/orion-board/orion-board-commands). If they remain unresponsive for <u>two weeks</u> (or are clearly active elsewhere while ignoring the ticket), you may request in <ChannelBadge label="📙moderators" link="https://discord.com/channels/734595073920204940/943466763314663474"/> that they be given <RoleBadge role="Restricted Access" color="#e87878" /> until they respond.
+While waiting for acknowledgement, **ping the member every ~24 hours** to bring the ticket back to their attention. Use <code>/reminder</code> — if you opened the ticket yourself, set <code>user</code> to the member so you do not ping yourself. Warning tickets ping the warned member automatically when <code>user</code> is left empty. Cooldown and options: [Slash Commands — /reminder](/docs/general-handbook/orion-board/orion-board-commands). If they do not reply or acknowledge within <u>3 days</u>, Orion gives them <RoleBadge role="Restricted Access" color="#e87878" /> automatically and removes it once they acknowledge. See [If they never acknowledge](/docs/general-handbook/orion-board/orion-board-server-mail#ignored-warning). If Orion did not restrict them, for example because they replied once and then went quiet, or they are clearly active elsewhere while ignoring the ticket, you may still request in <ChannelBadge label="📙moderators" link="https://discord.com/channels/734595073920204940/943466763314663474"/> that they be given <RoleBadge role="Restricted Access" color="#e87878" /> until they respond.
 
 If this still does not work, the <RoleBadge role="Head Moderator" color="#e68027" /> may decide to close the ticket and log it as "unresponsive".
 :::
@@ -203,7 +203,7 @@ If this still does not work, the <RoleBadge role="Head Moderator" color="#e68027
 </details>
 
 :::tip Close Request
-When staff feel the user is done—but want the member to close when they're ready—use `/close-request`. The ticket opener gets Close/Deny buttons. Only the opener can use them.
+When staff feel the user is done—but want the member to close when they're ready—use `/close-request`. The ticket opener gets Close/Deny buttons. Only the opener can use them. To ask another member of the ticket instead, set the `user` option: only that member can use the buttons.
 :::
 
 ## Logging the Ticket

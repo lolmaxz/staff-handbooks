@@ -67,6 +67,10 @@ Inactivity may result in a discussion with the <RoleBadge role="Head of Security
 Being part of the security team does <strong>not</strong> grant permission to record events. Recordings are only allowed during explicitly stated events.
 :::
 
+:::note Activity stats
+The events you sign up for as security are recorded in staff activity stats. They are only used to let the managers know how active each staff member is and to see who is missing in action.
+:::
+
 ## Related
 
 - [Hephia Event System](/docs/event-staff-handbook/hephia-event-system)
