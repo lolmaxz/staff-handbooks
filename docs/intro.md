@@ -82,9 +82,8 @@ For more information, see the post: **["IMPORTANT CONCERNING THIS CHANNEL"](http
 ### Staff Perks & Features 🎁
 
 - **<Link to="/docs/general-handbook/staff-perks">Staff Perks</Link>** - Complete overview of all staff benefits
-- **Staff Custom Emojis** - Each staff member can introduce one new emoji to the server (animated or not)! See the post: **["Staff Custom Emojis?! :O"](https://discord.com/channels/734595073920204940/1314035968835063878)**
-- **Staff Merchandise** - Request Eden Apis merchandise (shipping address needed and subject to availability). Check the post: **[🛍️ Staff Merchandise](https://discord.com/channels/734595073920204940/1313995738627440661)**
-- **Staff World Pictures** - As staff, we love to showcase you in our world with a nice picture! These pictures are also used for our yearly New Year big group staff picture. Learn how to submit your picture: **<Link to="/docs/general-handbook/staff-perks/staff-pictures">How to Take Staff Pictures</Link>** | Submit in thread: **[Staff World Picture Selection](https://discord.com/channels/734595073920204940/1205298011450638357)**
+- **<Link to="/docs/general-handbook/staff-hub">Staff Hub</Link>** - Where you set up your poster, playing card, emoji, VRChat group and merch
+- **<Link to="/docs/general-handbook/staff-perks/staff-pictures">How to Take Staff Pictures</Link>** - For the VRChat world and our yearly New Year group picture
 
 :::warning Work in Progress ⚠️
 This documentation will be updated regularly. If you have any questions or suggestions, please reach out to **maxbunni** on Discord, or propose changes directly through **[GitHub!](https://github.com/lolmaxz/staff-handbooks)**

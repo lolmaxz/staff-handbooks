@@ -101,6 +101,7 @@ const sidebars: SidebarsConfig = {
         "general-handbook/staff-channels",
         "general-handbook/group-instance-rules",
         "general-handbook/staff-voting-explained",
+        "general-handbook/staff-hub",
         "general-handbook/staff-hiatus",
         {
           type: "category",
