@@ -134,8 +134,10 @@
   background-clip: padding-box;
 }
 
+/* minmax(0, …): a long unwrapped line must not make the column wider than the page. */
 .stage {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .stageSizer,
@@ -151,6 +153,7 @@
 
 .listSlot {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   margin-bottom: 8px;
 }
@@ -258,6 +261,13 @@
   width: min(100%, 380px);
   margin-left: auto;
   margin-right: auto;
+}
+
+/* On a real phone, line up with the text instead of centering a narrower frame. */
+@media (max-width: 480px) {
+  .mobileFrame {
+    width: 100%;
+  }
 }
 
 .mStack {
