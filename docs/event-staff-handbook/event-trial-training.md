@@ -29,7 +29,20 @@ Your trial period requires you to actively staff a minimum of **6 events** in to
 
 ## 📅 Getting Scheduled for Training {#getting-scheduled}
 
-Your first practical step is to get on the weekly schedule so the <RoleBadge role="Event Committee" color="#db1cb8" /> can pair you with a <RoleBadge role="Senior Event Team" color="#3fa7ff" /> trainer. **You are also responsible for reaching out to trainers** unless they contact you first.
+How you get scheduled depends on which training you are at. For **trainings 1-4** you join an event that is already on the schedule, so you do **not** submit any availability. For **trainings 5 and 6** you are the one hosting, so you submit your availability in the Eden Scheduler.
+
+**You are responsible for reaching out to trainers** unless they contact you first.
+
+## Trainings 1-4 (Security shadow x2, Security observed, Co-host) {#trainings-1-4}
+
+### Get paired and coordinate {#3-get-paired-and-coordinate}
+
+- The <RoleBadge role="Event Committee" color="#db1cb8" /> may pair you with a <RoleBadge role="Senior Event Team" color="#3fa7ff" /> member whose schedule matches yours.
+- Training sessions are coordinated around when you're both free — confirm times in Discord when needed
+- Keep an eye on the <ChannelBadge variant="thread" label="📋CURRENT WEEK'S SCHEDULE" link="https://discord.com/channels/734595073920204940/1208883577643597834" /> thread in <ChannelBadge variant="post" label="📆event-scheduling" link="https://discord.com/channels/734595073920204940/1024399192300454029" />, or **Calendar** in the scheduler ([Shared Calendar](/docs/general-handbook/eden-scheduler/eden-scheduler-shared-calendar)). Look for <RoleBadge role="Senior Event Team" color="#3fa7ff" /> <img src={require("../../static/img/senior_event_team_role_icon.png").default} alt="Senior Event Team Role Icon" width="20" /> or <RoleBadge role="Event Committee" color="#db1cb8" /> <img src={require("../../static/img/event_committee_role_icon.png").default} alt="Event Committee Role Icon" width="20" /> next to names on the schedule.
+- If you want to train at a certain event, ask in <ChannelBadge label="📘events-organization" link="https://discord.com/channels/734595073920204940/741166096421486645" />. If the event is hosted by a <RoleBadge role="Senior Event Team" color="#3fa7ff" /> or <RoleBadge role="Event Committee" color="#db1cb8" /> they can train you, otherwise a separate <RoleBadge role="Senior Event Team" color="#3fa7ff" /> or <RoleBadge role="Event Committee" color="#db1cb8" /> will need to be there to train you.
+
+## Trainings 5 and 6 (Host with a co-host, Host observed) {#trainings-5-and-6}
 
 <StepTimeline
   title="Getting scheduled"
@@ -53,19 +66,19 @@ Your first practical step is to get on the weekly schedule so the <RoleBadge rol
     },
     {
       label: "Train",
-      detail: "6 events below",
-      recap: "Work through the 5 training stages below — 6 events total from security shadowing through solo host observed.",
+      detail: "Your last 2 events",
+      recap: "Host one event with a Senior as your co-host, then host one while a Senior observes.",
     },
   ]}
 />
 
-### 1. Open the Eden Scheduler
+### Part 1: Open the Eden Scheduler
 
 - Go to [schedule.theedenapis.com](https://schedule.theedenapis.com) and click **Log in with Discord**
 - Click **Host** in the navigation, or use **Add Availabilities** on **Home**
 - Full form walkthrough with screenshots: [Host Availability](/docs/general-handbook/eden-scheduler/eden-scheduler-host-availability)
 
-### 2. Submit your availability
+### Part 2: Submit your availability
 
 - Click **Add Availabilities** (or **Edit Availabilities**) on the week card
 - Set your **quota** — max training sessions you want that week
@@ -92,17 +105,6 @@ On each slot, use the time and timezone toggles:
 
 :::tip 💖 Quota
 You can list many slots, but scheduling tries to limit you to the **quota** you set. That helps manage your workload and keeps distribution fair.
-:::
-
-### 3. Get paired and coordinate
-
-- The <RoleBadge role="Event Committee" color="#db1cb8" /> pairs you with a <RoleBadge role="Senior Event Team" color="#3fa7ff" /> member whose schedule matches yours
-- Training sessions are coordinated from both availabilities — confirm times in Discord when needed
-
-:::tip Finding senior staff
-After Committee **Push**es the week, check the <ChannelBadge variant="thread" label="📋CURRENT WEEK'S SCHEDULE" link="https://discord.com/channels/734595073920204940/1208883577643597834" /> thread in <ChannelBadge variant="post" label="📆event-scheduling" link="https://discord.com/channels/734595073920204940/1024399192300454029" />, or **Calendar** in the scheduler ([Shared Calendar](/docs/general-handbook/eden-scheduler/eden-scheduler-shared-calendar)). Look for <RoleBadge role="Senior Event Team" color="#3fa7ff" /> <img src={require("../../static/img/senior_event_team_role_icon.png").default} alt="Senior Event Team Role Icon" width="20" /> or <RoleBadge role="Event Committee" color="#db1cb8" /> <img src={require("../../static/img/event_committee_role_icon.png").default} alt="Event Committee Role Icon" width="20" /> next to names on the schedule.
-
-Once you find an event hosted by Senior staff or Committee, ask in <ChannelBadge label="📘events-organization" link="https://discord.com/channels/734595073920204940/741166096421486645" /> if they can train you during that slot.
 :::
 
 Weekly workflow for hosts (including trials): [Scheduling Procedures](../Hosts/scheduling-procedures). Portal overview: [Eden Scheduler](/docs/general-handbook/eden-scheduler).
