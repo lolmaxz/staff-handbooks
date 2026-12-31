@@ -28,7 +28,7 @@ Once you're accepted, you'll get the <RoleBadge role="Event Trial" color="#f75ed
 <CardGrid columns={1}>
   <Card title="What's on Event Trial Training" status="success" icon="🎓">
     <ul>
-      <li><strong>Getting scheduled</strong> — log in, submit availability, find a trainer</li>
+      <li><strong>Getting scheduled</strong> — find a trainer (trainings 1-4), then submit your availability (trainings 5 and 6)</li>
       <li><strong>6-event training path</strong> — security and host stages in order</li>
       <li><strong>Feedback areas</strong> — pings, invites, hosting, worlds, and more</li>
       <li><strong>After trial</strong> — promotion to <RoleBadge role="Event Host" color="#f75edb" /> and/or <RoleBadge role="Event Security" color="#3fa7ff" /></li>
